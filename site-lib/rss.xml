@@ -1,0 +1,344 @@
+<?xml version="1.0" encoding="UTF-8"?><rss xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:content="http://purl.org/rss/1.0/modules/content/" xmlns:atom="http://www.w3.org/2005/Atom" version="2.0"><channel><title><![CDATA[Škola]]></title><description><![CDATA[Obsidian digital garden]]></description><link>http://github.com/dylang/node-rss</link><image><url>site-lib/media/favicon.png</url><title>Škola</title><link></link></image><generator>Webpage HTML Export plugin for Obsidian</generator><lastBuildDate>Wed, 09 Dec 2026 19:55:20 GMT</lastBuildDate><atom:link href="site-lib/rss.xml" rel="self" type="application/rss+xml"/><pubDate>Wed, 09 Dec 2026 19:55:11 GMT</pubDate><ttl>60</ttl><dc:creator></dc:creator><item><title><![CDATA[STAO_P1 Proslunění]]></title><description><![CDATA[Teorie: <a class="internal-link" href="stao/osvětlení/stao_o01-slunce-a-světelné-záření.html" data-href="STAO_O01 Slunce a světelné záření" target="_self" rel="noopener nofollow">STAO_O01 Slunce a světelné záření</a>, <a class="internal-link" href="stao/osvětlení/stao_o02-proslunění.html" data-href="STAO_O02 Proslunění" target="_self" rel="noopener nofollow">STAO_O02 Proslunění</a> · vzorce: <a class="internal-link" href="stao/stao_vzorečkovník.html" data-href="STAO_Vzorečkovník" target="_self" rel="noopener nofollow">STAO_Vzorečkovník</a><br>Zadání ze slajdů (1. úloha.pdf, slajdy 1–2)
+<img alt="STAO_P1 Zadání úlohy 1 - slajd 1.png" src="stao/prilohy/stao_p1-zadání-úlohy-1-slajd-1.png" target="_self"><br>
+<img alt="STAO_P1 Zadání úlohy 1 - příklad vhodného zadání.png" src="stao/prilohy/stao_p1-zadání-úlohy-1-příklad-vhodného-zadání.png" target="_self"> Situace M 1:500 – posuzovaný objekt + min. 3 stínící objekty, odstupy, výšky budov (u posuzovaného objektu výšky podlaží), sever, zeměpisné souřadnice.
+Skutečný sever: mapa v S-JTSK → spočti meridiánovou konvergenci a nanes ji po směru hodinových ručiček od svislých souřadnicových čar,
+sever změřený buzolou / zeměpisná síť → konvergence se neuvažuje. Půdorys bytu M 1:100 – plochy místností → urči obytné místnosti (viz níže) a vyber okno s KB (velikost okna, orientace).
+Neúčinný (neefektivní) úhel v půdorysu – z KB se vedou spojnice na hrany ostění; paprsky mimo tento úhel do KB nedopadnou.
+Převýšení stínících objektů nad KB → podle něj se vybere křivka zastínění (číslo 1, 2, 3 … na diagramu).
+Diagram zastínění se položí do situace (bod KB, osa na sever) → vyznačí se neúčinné úhly a části objektů, které stíní → odečtou se časové intervaly, kdy svítí Slunce do KB → sečíst minuty → porovnat s 90 min.
+Doplnění oproti přednáškám – požadavky použité v úloze KB: 300 mm nad středem spodní hrany otvoru, ale min. 1,2 m nad podlahou.
+Obytná místnost (pro proslunění): ≥ 8 m²; byt s jedinou obytnou místností ≥ 16 m²; kuchyň je obytná až od 12 m².
+Byt (RD) je prosluněný, je-li prosluněna alespoň jedna obytná místnost. U staveb pro bydlení nejsou požadavky na proslunění závazné (doporučení). Pro každý roh překážky se určí azimut a elevační úhel:
+( – převýšení rohu překážky nad KB, – vodorovná vzdálenost KB–roh). Pokud je v daném azimutu výška Slunce , Slunce do KB svítí.<br><img alt="STAO_P1 Kritické azimuty a elevační úhly.png" src="stao/prilohy/stao_p1-kritické-azimuty-a-elevační-úhly.png" target="_self"><br><img alt="STAO_P1 Diagram zastínění - vyřešený příklad.png" src="stao/prilohy/stao_p1-diagram-zastínění-vyřešený-příklad.png" target="_self">
+Převýšení stínícího objektu 15 m → v M 1:500 je to 30 mm → křivka č. 3. Slunce svítí do KB od 8:35 do 9:55 (80 min) a od 13:45 do 15:25 (100 min) → 180 min ≥ 90 min → vyhovuje.
+Krajní časy diagramu 7:23 a 16:37 = okamžiky, kdy má Slunce 21. 3. na 50,1° s. š. výšku právě 13° (viz výpočet níže).
+Vlastní procvičovací příklad – ve slajdech je jen vzorec a pravidlo vynášení (1. úloha.pdf, slajd 6), číselné zadání pro Prahu/Ostravu v podkladech není.<br><img alt="STAO_P1 Meridiánová konvergence - slajd.png" src="stao/prilohy/stao_p1-meridiánová-konvergence-slajd.png" target="_self">Zadání: Situace v S-JTSK, Praha (). Urči odklon skutečného severu.→ skutečný poledník je oproti svislým čarám S-JTSK pootočen o 7,8° ve směru hodinových ručiček. (Na východě ČR je větší → menší, např. Ostrava → .)Vlastní procvičovací příklad – požadavek min. výšky 13° je z podkladů (1. úloha.pdf slajd 4, stao_cviceni.pdf), samotný výpočet časů v podkladech není.Zadání: , 21. 3. (). Urči, od kdy do kdy je Slunce výše než 13° (pravý sluneční čas).→ 7:22 až 16:38 PSČ ✓ (přesně krajní čísla na diagramu zastínění).<br><img alt="STAO_ZT Vzorový test - strana 1.png" src="stao/prilohy/stao_zt-vzorový-test-strana-1.png" target="_self">Zadání: Byt v 10. NP, volná krajina (nic nestíní), s. š., v. d., sever změřen buzolou (šipka svírá 30° se svislicí, míří dolů-doleva). Které místnosti jsou obytné a které prosluněné?→ 5 obytných místností.
+Sever měřen buzolou → meridiánová konvergence se neuvažuje (konvergence je jen „chyba“ mapy S-JTSK; je v zadání jako chyták).
+Sever míří dolů a je pootočen o 30° → horní fasáda (kuchyň, obývák) má azimut normály ≈ 150° (JJV), dolní fasáda (pracovna, dětský pokoj, ložnice) ≈ 330° (SSZ).
+Dolní fasáda: Slunce 21. 3. zapadá na azimutu 270°, do okna s normálou 330° by svítilo jen extrémně šikmo (&gt; 60° od normály) a nízko → neprosluněné.
+Okno 1,5 m ve zdi tl. 0,4 m → paprsky do KB jen v úhlu od normály → azimuty 88° až 212°.
+EN (21. 3., ): od 7:22 do okamžiku, kdy azimut dosáhne 212° (13:42) → ≈ 380 min ≥ 90 min ✓
+ČSN (1. 3., , ): od 7:09 do 13:53 → ≈ 400 min ≥ 90 min ✓
+Okna horní fasády: kuchyň 1,5 m (parapet 0,8 m), obývák 1,5 m (parapet 0,8 m). Předpoklad světlé výšky okna ≈ 1,5 m → plocha ≈ 2,25 m².Výsledek
+5 obytných místností; prosluněna je kuchyň (podle EN i ČSN) a obývací pokoj (jen podle EN) – obývák nesplní podmínku ČSN 73 4301, že okno má mít ≥ 1/10 podlahové plochy. Byt je prosluněný podle obou norem (stačí jedna místnost).
+<br><img alt="STAO_Z T2 Schéma objektu.png" src="stao/prilohy/stao_z-t2-schéma-objektu.png" target="_self">Zadání: Volně stojící objekt výšky 35 m (půdorys ve tvaru L, odsazené křídlo 25 m). Urči oblohovou složku činitele denní osvětlenosti v bodě A v exteriéru těsně u paty fasády. Výsledek zapiš do tabulky veličina – hodnota – jednotka.
+Bod je venku → žádné okno, rám ani sklo → (nic se nenásobí).
+Fasáda je svislá rovina přímo za bodem → zakryje přesně polovinu oblohové polokoule. Výška 35 m nehraje roli: i nekonečně vysoká stěna zakryje jen tu polovinu za sebou.
+Odsazené křídlo leží za rovinou fasády (o 25 m dozadu) → do poloprostoru před fasádou nezasahuje, nic dalšího nestíní. Řez (svislá rovina kolmá na fasádu): bod vidí oblohu od obzoru (0°) až po zenit (90°) → celá „polovina“ sítě → dílků (maximum pro svislou rovinu).
+Půdorys: vidí celý poloprostor před fasádou, od jednoho konce obzoru k druhému (180°) → dílků (maximum).
+Proč Jas zatažené oblohy se mění jen s výškou nad obzorem, ne se světovou stranou. Polovina oblohy (rozdělená svislou rovinou) proto dá přesně polovinu venkovní osvětlenosti , ať je jas gradovaný jakkoli. Celá obloha = 100 %, polovina = 50 %; korekce se nepoužije.
+<br>Chyták
+Výška 35 m a rozměry 25 m jsou zbytečné údaje. Rozhoduje jen to, že bod stojí u svislé stěny a nic jiného ho nestíní. Podrobně viz <a class="internal-link" href="stao/příklady/stao_p2-činitel-denní-osvětlenosti.html#Příklad z testu – KB v exteriéru u paty objektu" data-href="STAO_P2 Činitel denní osvětlenosti#Příklad z testu – KB v exteriéru u paty objektu" target="_self" rel="noopener nofollow">STAO_P2 Činitel denní osvětlenosti &gt; Příklad z testu – KB v exteriéru u paty objektu</a>.
+Zadání: Z hlediska zrakové pohody se podle ČSN EN 17037+A1 normují požadavky na (označte správnou možnost):
+a) minimální plochu osvětlovacího otvoru · b) úroveň denního osvětlení · c) funkci interiéru · d) činitel prostupu světlaOdpověď: b) úroveň denního osvětlení ✓4 kritéria EN 17037 úroveň (příspěvek) denního světla · 2. výhled · 3. proslunění (21. 3., ≥ 90 min, Slunce ≥ 13°) · 4. ochrana před oslněním K posouzení byla vybrána místnost … Do kontrolního bodu KB … svítí Slunce od … do … (a od … do …), což je celkem … minut dne 21. března. To je více (méně) než požadovaných 90 minut → (NE)VYHOVUJE podle ČSN EN 17037+A1. Byt proto (ne)lze považovat za prosluněný.
+U nevyhovujícího závěru napsat doporučení (jiná místnost, větší/jinak umístěné okno, menší ostění…).
+<br>Souvisí: <a class="internal-link" href="stao/příklady/stao_příklady-–-přehled.html" data-href="STAO_Příklady – přehled" target="_self" rel="noopener nofollow">STAO_Příklady – přehled</a> · další <a class="internal-link" href="stao/příklady/stao_p2-činitel-denní-osvětlenosti.html" data-href="STAO_P2 Činitel denní osvětlenosti" target="_self" rel="noopener nofollow">STAO_P2 Činitel denní osvětlenosti</a>]]></description><link>stao/příklady/stao_p1-proslunění.html</link><guid isPermaLink="false">STAO/Příklady/STAO_P1 Proslunění.md</guid><pubDate>Wed, 09 Dec 2026 06:22:59 GMT</pubDate><enclosure url="." length="0" type="false"/><content:encoded>&lt;figure&gt;&lt;img src=&quot;.&quot;&gt;&lt;/figure&gt;</content:encoded></item><item><title><![CDATA[stao_priprava_na_zapocet]]></title><link>stao/příprava-na-zápočet/stao_priprava_na_zapocet.html</link><guid isPermaLink="false">STAO/Příprava na zápočet/stao_priprava_na_zapocet.pdf</guid><pubDate>Wed, 09 Dec 2026 00:01:36 GMT</pubDate></item><item><title><![CDATA[STAO_Z08 Teorie – otázky a klíč]]></title><description><![CDATA[Vždy jedna správná odpověď. Klíč je u každé otázky sbalený. Odpovídá přednáškám (ověřeno). ← <a class="internal-link" href="stao/příprava-na-zápočet/stao_z00-příprava-na-zápočet-–-přehled.html" data-href="STAO_Z00 Příprava na zápočet – přehled" target="_self" rel="noopener nofollow">STAO_Z00 Příprava na zápočet – přehled</a>S1) Činitel denní osvětlenosti je poměr:
+a) plochy okna k ploše podlahy · b) osvětlenosti venku k osvětlenosti v interiéru · c) osvětlenosti v bodě interiéru k současné osvětlenosti venku na necloněné vodorovné rovině · d) jasu oblohy k jasu překážkyKlíč
+c) – [%], při rovnoměrně zatažené obloze.
+S2) Oblohová složka představuje světlo:
+a) odražené od vnitřních povrchů · b) odražené od podlahy · c) přicházející do bodu přímo z oblohy · d) odražené od vnějších překážekKlíč
+c) – z oblohy přímo, odraz od vnějších překážek, od vnitřních povrchů.
+S3) Při rovnoměrně zatažené obloze (gradovaný jas) je jas oblohy:
+a) nejvyšší u obzoru · b) všude stejný · c) nejvyšší ve směru Slunce · d) nejvyšší v zenitu (≈ 3× vyšší než u obzoru)Klíč
+d) – : obzor 3/7, zenit 9/7 → 3 : 1.
+S4) Proslunění je:
+a) přímý dopad paprsků na venkovní plochy · b) osvětlení interiéru rozptýleným světlem · c) přímý dopad slunečních paprsků do interiéru · d) ohřev interiéru IR zářenímKlíč
+c) – oslunění = venkovní plochy, proslunění = interiér.
+S5) Podle ČSN EN 17037+A1 je byt prosluněn, jestliže paprsky dopadají do KB:
+a) ≥ 30 min v obou KB · b) ≥ 3 h v obou KB · c) ≥ 60 min dne 1. 3. · d) ≥ 90 min a stačí posoudit 1 KBKlíč
+d) – podle EN stačí 1 KB (ČSN: KB v obou oknech, 1/3 obytných ploch – podle EN se neověřuje).
+S6) Pro proslunění je obytnou místností kuchyň o ploše alespoň:
+a) 12 m² · b) 20 m² · c) 16 m² · d) 8 m²Klíč
+a) – kuchyň ≥ 12 m², ostatní obytné místnosti ≥ 8 m².
+S7) Kontrolní bod podle ČSN leží:
+a) 300 mm nad středem spodní hrany otvoru, min. 1200 mm nad podlahou · b) u podlahy uprostřed místnosti · c) 1500 mm nad podlahou v nejhlubším místě · d) na parapetuKlíč
+a) – podle EN je KB v rovině vnitřního líce stěny.
+S8) Meridiánová konvergence závisí pouze na:
+a) deklinaci · b) zeměpisné šířce · c) hodinovém úhlu · d) zeměpisné délceKlíč
+d) – .
+S9) Deklinace Slunce o rovnodennosti je:
+a) 0° · b) +23,45° · c) 50,1° · d) −23,45°Klíč
+a) – +23,45° 21. 6., −23,45° 22. 12.
+S10) Polední výška Slunce na 50° s. š. o rovnodennosti je přibližně:
+a) 40° · b) 63° · c) 25° · d) 90°Klíč
+a) – .
+S11) Jednotkou jasu je:
+a) lm · b) cd/m² · c) cd · d) lxKlíč
+b) – tok lm, svítivost cd, osvětlenost lx, jas cd/m².
+S12) Barevné (fotopické) vidění zajišťují:
+a) sklivec · b) čípky · c) tyčinky · d) zorniceKlíč
+b) – čípky (≈ 7·10⁶) barevné, tyčinky (≈ 130·10⁶) skotopické.
+S13) Schopnost oka ostře zobrazit předměty v různých vzdálenostech se nazývá:
+a) adaptace · b) fototropický reflex · c) akomodace · d) readaptaceKlíč
+c) – adaptace = přizpůsobení jasům.
+S14) Podle EN 17037 musí být minimální cílová osvětlenost (100 lx) dosažena na:
+a) 25 % · b) 50 % · c) celé srovnávací rovině · d) 95 % srovnávací rovinyKlíč
+d) – lx na 50 %, lx na 95 %.
+S15) Rovnoměrnost denního osvětlení se vyjadřuje:
+a) · b) · c) · d) (resp. )Klíč
+d) – v úloze 3 .
+S16) Vodorovné clony (markýzy, balkony) jsou doporučeny na fasádách:
+a) všude stejně · b) V a Z · c) J, JV a JZ · d) SKlíč
+c) – svislé clony jsou účinné na V a Z.
+S17) Vzrostlá listnatá zeleň při regulaci denního světla:
+a) stíní celý rok stejně, počítá se vždy · b) v létě stíní, v zimě propouští, ve výpočtu se zpravidla neuvažuje · c) v zimě stíní víc · d) nemá vlivKlíč
+b)
+A1) Zdvojnásobení vzdálenosti od bodového zdroje ve volném poli sníží hladinu o:
+a) 6 dB · b) 3 dB · c) 12 dB · d) 10 dBKlíč
+a) – dB.
+A2) Dva stejně hlasité nekorelované zdroje zvýší hladinu o:
+a) 3 dB · b) 10 dB · c) 0 dB · d) 6 dBKlíč
+a) – ; tři zdroje 4,8 dB, deset 10 dB.
+A3) Činitel směrovosti zdroje na odrazivém terénu je:
+a) 2 · b) 4 · c) 0,5 · d) 1Klíč
+a) – volný prostor 1, poloprostor 2, čtvrtprostor 4.
+A4) Hygienické limity pro chráněný venkovní prostor staveb (bez korekcí):
+a) den 50, noc 40 dB · b) 60/50 · c) 40/30 · d) 55/45Klíč
+a) – den (8 nejhlučnějších hodin), noc ; porovnává se bez +3 dB.
+A5) Hladina akustického výkonu :
+a) závisí na vzdálenosti · b) se měří v m² · c) charakterizuje zdroj nezávisle na vzdálenosti a prostředí · d) je hladina v dozvukovém poliKlíč
+c) – emise, imise (závisí na ).
+A6) Doba dozvuku podle Sabina je:
+a) úměrná objemu, nepřímo úměrná pohltivosti · b) naopak · c) úměrná · d) nezávislá na objemuKlíč
+a) – .
+A7) Poloměr dozvuku je vzdálenost, ve které:
+a) přestává platit Sabine · b) je hladina nulová · c) je nejkratší · d) je intenzita přímého zvuku rovna intenzitě dozvukového poleKlíč
+d)
+A8) Zdvojnásobení plošné hmotnosti jednoduché konstrukce zvýší přibližně o:
+a) 6 dB · b) 20 dB · c) 3 dB · d) 12 dBKlíč
+a) – .
+A9) Koincidenční (kritický) kmitočet je kmitočet, při kterém:
+a) se zhorší , protože vlnové délky ohybové a dopadající vlny splynou · b) se zvuk šíří rychlostí světla · c) je pohltivost 1 · d) je nejvyššíKlíč
+a)
+A10) Stavební neprůzvučnost je oproti laboratorní obvykle:
+a) stejná · b) vyšší · c) nulová · d) nižší kvůli bočním cestámKlíč
+d) – např. , dB.
+A11) U kročejové neprůzvučnosti znamená nižší :
+a) lepší izolaci · b) vyšší pohltivost · c) horší izolaci · d) vyšší hmotnost stropuKlíč
+a)
+A12) Porézní pohlcovač je účinný, je-li jeho tloušťka (kolmý dopad) alespoň:
+a) 2λ · b) λ/4 () · c) λ/100 · d) λKlíč
+b) – pro difúzní dopad .
+A13) Kmitající membrány a desky pohlcují zvuk:
+a) v širokém pásmu vysokých · b) v úzkém pásmu zpravidla nízkých kolem · c) jen nad 4000 Hz · d) všude stejněKlíč
+b) – .
+A14) U složené konstrukce výslednou nejvíce zhorší:
+a) nejtlustší část · b) část s nejnižší , zvlášť s velkou plochou (díra ) · c) nejlehčí část · d) vždy dveřeKlíč
+b)
+A15) Filtr A nejvíce tlumí:
+a) nízké kmitočty · b) 1000 Hz · c) vysoké · d) nicKlíč
+a) – dB.
+A16) Zvuk se ve vzduchu šíří jako:
+a) příčné · b) torzní · c) podélné vlnění · d) ohybovéKlíč
+c) – m/s.
+A17) V difúzním zvukovém poli platí:
+a) hustota akustické energie je všude stejná · b) pohltivost je nulová · c) zvuk se šíří jedním směrem · d) hladina klesá s Klíč
+a) – a všechny směry dopadu jsou stejně pravděpodobné.
+A18) Hustý porost do 20 m sníží hladinu obvykle o:
+a) nejvýše asi 1 dB (do 2000 Hz) · b) 30 dB · c) 20 dB · d) 10 dBKlíč
+a) – hlavně psychologický efekt.
+A19) Útlum překážkou roste:
+a) jen se vzdáleností · b) s klesajícím · c) nezávisí na · d) s rostoucím a rozdílem drah (rostoucí )Klíč
+d) – .
+<br>Předchozí: <a class="internal-link" href="stao/příprava-na-zápočet/stao_z07-doplňkové-příklady-c1-c3.html" data-href="STAO_Z07 Doplňkové příklady C1-C3" target="_self" rel="noopener nofollow">STAO_Z07 Doplňkové příklady C1-C3</a> · Přehled: <a class="internal-link" href="stao/příprava-na-zápočet/stao_z00-příprava-na-zápočet-–-přehled.html" data-href="STAO_Z00 Příprava na zápočet – přehled" target="_self" rel="noopener nofollow">STAO_Z00 Příprava na zápočet – přehled</a>]]></description><link>stao/příprava-na-zápočet/stao_z08-teorie-–-otázky-a-klíč.html</link><guid isPermaLink="false">STAO/Příprava na zápočet/STAO_Z08 Teorie – otázky a klíč.md</guid><pubDate>Wed, 09 Dec 2026 00:01:35 GMT</pubDate></item><item><title><![CDATA[STAO_Z07 Doplňkové příklady C1-C3]]></title><description><![CDATA[Čísla si vymyslel autor PDF. ← <a class="internal-link" href="stao/příprava-na-zápočet/stao_z00-příprava-na-zápočet-–-přehled.html" data-href="STAO_Z00 Příprava na zápočet – přehled" target="_self" rel="noopener nofollow">STAO_Z00 Příprava na zápočet – přehled</a>10 KB: = 4,2; 3,1; 2,6; 2,2; 1,9; 1,6; 1,3; 1,1; 0,9; 0,8 %. Posuď a) v ≥ 50 % bodů, b) v ≥ 95 % bodů, c) .Řešení
+a) 4/10 = 40 % &lt; 50 % ✗ · b) 10/10 = 100 % ✓ · c) ✗<br>
+Excel: =COUNTIF(rozsah;"&gt;=2")/POČET(rozsah), =MIN(rozsah)/MAX(rozsah) – viz <a class="internal-link" href="stao/příklady/stao_p3-množství-a-kvalita-denního-světla.html" data-href="STAO_P3 Množství a kvalita denního světla" target="_self" rel="noopener nofollow">STAO_P3 Množství a kvalita denního světla</a>.
+KB v 1. NP 3,0 m nad terénem. Přímo na jih ve vzdálenosti 15 m bude nová budova. Jak vysoká smí být, aby Slunce 21. 3. v poledne () ještě svítilo do KB?Řešení → m → max. 15,5 m nad terénem
+Obývák 4,5 × 6,0 m, okno 1,8 × 1,5 m, parapet 0,85 m. a) Výška KB (ČSN)? b) Okno ≥ 1/10 podlahy? c) Je místnost obytná?Řešení
+a) 0,85 + 0,3 = 1,15 &lt; 1,2 → 1,2 m · b) potřeba 2,7 m², okno 2,7 m² → vyhoví (přesně) · c) 27 m² ≥ 8 → obytná
+<br>Předchozí: <a class="internal-link" href="stao/příprava-na-zápočet/stao_z06-příklady-ke-vzorcům-f1-f34.html" data-href="STAO_Z06 Příklady ke vzorcům F1-F34" target="_self" rel="noopener nofollow">STAO_Z06 Příklady ke vzorcům F1-F34</a> · Další: <a class="internal-link" href="stao/příprava-na-zápočet/stao_z08-teorie-–-otázky-a-klíč.html" data-href="STAO_Z08 Teorie – otázky a klíč" target="_self" rel="noopener nofollow">STAO_Z08 Teorie – otázky a klíč</a>]]></description><link>stao/příprava-na-zápočet/stao_z07-doplňkové-příklady-c1-c3.html</link><guid isPermaLink="false">STAO/Příprava na zápočet/STAO_Z07 Doplňkové příklady C1-C3.md</guid><pubDate>Wed, 09 Dec 2026 00:01:35 GMT</pubDate></item><item><title><![CDATA[STAO_Z06 Příklady ke vzorcům F1-F34]]></title><description><![CDATA[Ke každému vzorci z <a class="internal-link" href="stao/stao_vzorečkovník.html" data-href="STAO_Vzorečkovník" aria-label="STAO_Vzorečkovník" data-tooltip-position="top" target="_self" rel="noopener nofollow">vzorečkovníku</a> jeden krátký příklad, čísla jsou vymyšlená. Přepočítáno – sedí vše kromě F14 (viz níže). ← <a class="internal-link" href="stao/příprava-na-zápočet/stao_z00-příprava-na-zápočet-–-přehled.html" data-href="STAO_Z00 Příprava na zápočet – přehled" target="_self" rel="noopener nofollow">STAO_Z00 Příprava na zápočet – přehled</a>F1 – Konvergence C: v. d. Urči .Řešení F2 – Činitel denní osvětlenosti: lx, lx. Urči .Řešení F3 – Součet složek: , , . Urči , posuď vůči 2,0 %.Řešení → nevyhoví
+F4 – Venkovní osvětlenost: rovnoměrně zatažená obloha, cd/m². Urči .Řešení F5 – Poměrná pozorovací vzdálenost: mm, mm. Urči .Řešení F6 – Činitel gradovaného jasu: , cd/m². Urči a .Řešení
+; F7 – Činitel sklonu: . Urči .Řešení F8 – Souhrnný prostup: , , , . Urči , .Řešení
+; F9 – Činitel plochy zasklení: m², m². Urči .Řešení F10 – Činitel jasu překážky: , cd/m². Urči .Řešení F11 – Průměrný činitel odrazu: podlaha 20 m² (0,2), strop 20 m² (0,7), stěny 50 m² (0,5). Urči .Řešení F12 – Oblohová složka: , , , . Urči .Řešení
+; F13 – Vnější odražená složka: , , , . Urči .Řešení F14 – Vnitřní odražená složka: , , hloubka m, bod 4 m od okna. Urči .Řešení = vzdálenost od zadní stěny = 6 − 4 = 2 m <br>Chyba v PDF
+PDF dosadilo m (od okna) a vyšlo mu 1,23 % – špatně. Ve vzorci je vzdálenost od stěny protilehlé oknu (slajd úlohy 2, viz <a class="internal-link" href="stao/příklady/stao_p2-činitel-denní-osvětlenosti.html" data-href="STAO_P2 Činitel denní osvětlenosti" target="_self" rel="noopener nofollow">STAO_P2 Činitel denní osvětlenosti</a>). Kontrola: u zadní stěny () musí vyjít .
+F15 – Hladina z intenzity: W/m². Urči .Řešení F16 – Hladina z tlaku: Pa. Urči .Řešení F17 – Hladina venku: dB, m, .Řešení F18 – Fresnelovo číslo a útlum: m, Hz.Řešení
+; F19 – Hladina A ze spektra: ve všech pásmech 125–4000 Hz dB.Řešení F20 – Hladina v dozvukovém poli: dB, , m².Řešení F21 – Pohltivost: podlaha 20 m² (0,1), stěny 50 m² (0,05), strop 20 m² (0,6). Urči , .Řešení
+; F22 – Ekvivalentní hladina: 3 h 70 dB, 5 h 60 dB. Urči .Řešení F23 – Poloměr dozvuku: m², , .Řešení – blíž převládá přímý zvuk, dál dozvukové pole.
+F24 – Sabine / Eyring: m³, m², .Řešení m²; ; F25 – Deskový rezonátor: kg/m², m. .Řešení F26 – Složená konstrukce: stěna 10 m² (), okno 2 m² ().Řešení F27 – Hladina v přijímací místnosti: dB, dB, m², m².Řešení F28 – Tloušťka porézního pohlcovače: 500 Hz, kolmý dopad, m/s, .Řešení F29 – Zákon hmotnosti: kg/m², Hz; dále cihly , m.Řešení
+; F30 – Neprůzvučnost z průzvučnosti: .Řešení F31 – Zlomové body (Watters): Hz, .Řešení
+; ; ; F32 – Dvojitá stěna: 2× SDK kg/m², m. .Řešení F33 – Plovoucí podlaha: , kg/m², Pa/m.Řešení F34 – Kritický kmitočet: m/s, m.Řešení <br>Předchozí: <a class="internal-link" href="stao/příprava-na-zápočet/stao_z05-příklady-z-přednášek-p1-p7.html" data-href="STAO_Z05 Příklady z přednášek P1-P7" target="_self" rel="noopener nofollow">STAO_Z05 Příklady z přednášek P1-P7</a> · Další: <a class="internal-link" href="stao/příprava-na-zápočet/stao_z07-doplňkové-příklady-c1-c3.html" data-href="STAO_Z07 Doplňkové příklady C1-C3" target="_self" rel="noopener nofollow">STAO_Z07 Doplňkové příklady C1-C3</a>]]></description><link>stao/příprava-na-zápočet/stao_z06-příklady-ke-vzorcům-f1-f34.html</link><guid isPermaLink="false">STAO/Příprava na zápočet/STAO_Z06 Příklady ke vzorcům F1-F34.md</guid><pubDate>Wed, 09 Dec 2026 00:01:35 GMT</pubDate></item><item><title><![CDATA[STAO_Z05 Příklady z přednášek P1-P7]]></title><description><![CDATA[Pozor, značení P1–P7 je z PDF – nesouvisí s tvými poznámkami <a class="internal-link" href="stao/příklady/stao_p1-proslunění.html" data-href="STAO_P1 Proslunění" aria-label="STAO_P1 Proslunění" data-tooltip-position="top" target="_self" rel="noopener nofollow">STAO_P1</a>–P6. ← <a class="internal-link" href="stao/příprava-na-zápočet/stao_z00-příprava-na-zápočet-–-přehled.html" data-href="STAO_Z00 Příprava na zápočet – přehled" target="_self" rel="noopener nofollow">STAO_Z00 Příprava na zápočet – přehled</a>Bodový zdroj na terénu, dB. a) ve 35 m? b) O kolik klesne při dvojnásobné vzdálenosti?Řešení
+a) : b) ŽB deska 200 mm, bez podlahy dB, kg/m². Těžká: kg/m², Pa/m, dB. Lehká: kg/m², Pa/m, dB. Urči a .Řešení
+; těžká: , lehká: , Nižší = lepší izolace.
+Vysoká clona bez vlivu terénu, 1000 Hz, . Urči .Řešení [D]. a) Zdravé oko, blízký bod 0,1 m, vzdálený ∞. b) Presbyopie, blízký bod 0,5 m.Řešení
+a) D (optimum 10–12 D) · b) D
+. a) Polední výška 21. 3. (), 21. 6. (+23,45°), 22. 12. (−23,45°). b) Výška 21. 3. v 10:00 PSČ.Řešení
+a) : 39,9°, 63,35°, 16,45°
+b) ; → ČSN: KB 300 mm nad středem spodní hrany otvoru, min. 1200 mm nad podlahou. Výška KB pro parapet a) 0,9 m, b) 0,8 m? Kde je KB podle EN?Řešení
+a) 0,9 + 0,3 = 1,2 m · b) 1,1 m &lt; 1,2 → 1,2 m
+EN: v rovině vnitřního líce stěny.
+Kuchyň 15,0, dětský 12,0, obývák 30,0, ložnice 18,4 m². a) Součet obytných ploch a třetina? b) Obývák má 2 okna po 1,8 m² – splní ČSN 1/10 jedním, nebo oběma? c) Kolik KB podle ČSN a EN, jaká doba?Řešení
+a) m², třetina 25,13 m² (podle EN se 1/3 neověřuje)
+b) potřeba 3,0 m² → jedno okno 1,8 ✗, obě 3,6 ✓
+c) ČSN 2 KB (v obou oknech), EN stačí 1 KB; ≥ 90 min
+<br>Předchozí: <a class="internal-link" href="stao/příprava-na-zápočet/stao_z04-příklady-ze-cvičení-v1-v8.html" data-href="STAO_Z04 Příklady ze cvičení V1-V8" target="_self" rel="noopener nofollow">STAO_Z04 Příklady ze cvičení V1-V8</a> · Další: <a class="internal-link" href="stao/příprava-na-zápočet/stao_z06-příklady-ke-vzorcům-f1-f34.html" data-href="STAO_Z06 Příklady ke vzorcům F1-F34" target="_self" rel="noopener nofollow">STAO_Z06 Příklady ke vzorcům F1-F34</a>]]></description><link>stao/příprava-na-zápočet/stao_z05-příklady-z-přednášek-p1-p7.html</link><guid isPermaLink="false">STAO/Příprava na zápočet/STAO_Z05 Příklady z přednášek P1-P7.md</guid><pubDate>Wed, 09 Dec 2026 00:01:35 GMT</pubDate></item><item><title><![CDATA[STAO_Z04 Příklady ze cvičení V1-V8]]></title><description><![CDATA[Stejné příklady jako na slajdech úloh 4–6 – se zadáním ze slajdů je máš v <a class="internal-link" href="stao/příklady/stao_p4-šíření-zvuku-venku.html" data-href="STAO_P4 Šíření zvuku venku" target="_self" rel="noopener nofollow">STAO_P4 Šíření zvuku venku</a>, <a class="internal-link" href="stao/příklady/stao_p5-šíření-zvuku-v-místnosti.html" data-href="STAO_P5 Šíření zvuku v místnosti" target="_self" rel="noopener nofollow">STAO_P5 Šíření zvuku v místnosti</a>, <a class="internal-link" href="stao/příklady/stao_p6-šíření-zvuku-mezi-místnostmi.html" data-href="STAO_P6 Šíření zvuku mezi místnostmi" target="_self" rel="noopener nofollow">STAO_P6 Šíření zvuku mezi místnostmi</a>. ← <a class="internal-link" href="stao/příprava-na-zápočet/stao_z00-příprava-na-zápočet-–-přehled.html" data-href="STAO_Z00 Příprava na zápočet – přehled" target="_self" rel="noopener nofollow">STAO_Z00 Příprava na zápočet – přehled</a>630 Hz: zdroj 99,1 dB, příjem 53,8 dB, s, m², m³. Urči .Řešení m² → SDK 12,5 mm, kg/m³, m/s, . Urči a ve 100 Hz.Řešení
+; kg/m² 125 Hz, dB, místnost 4 × 5 × 3 m, všechny povrchy .Řešení m², m² → Místnost z V3 + 20 osob, m².Řešení m², → (pokles ≈ 6,4 dB) m, dB, zdroj nad odrazivou rovinou.Řešení
+: K V5 přibude druhý zdroj, který v místě dá 50 dB.Řešení 125–4000 Hz: 52,1; 57,8; 60,6; 59,1; 63,3; 61,7 dB; = −16,1; −8,6; −3,2; 0; +1,2; +1,0.Řešení 2 h při 57 dB, 3 h při 55 dB, zbylé 3 h se neuvažují.Řešení (dělí se celými 8 h)
+<br>Předchozí: <a class="internal-link" href="stao/příprava-na-zápočet/stao_z03-příklady-učitele-u1-u3.html" data-href="STAO_Z03 Příklady učitele U1-U3" target="_self" rel="noopener nofollow">STAO_Z03 Příklady učitele U1-U3</a> · Další: <a class="internal-link" href="stao/příprava-na-zápočet/stao_z05-příklady-z-přednášek-p1-p7.html" data-href="STAO_Z05 Příklady z přednášek P1-P7" target="_self" rel="noopener nofollow">STAO_Z05 Příklady z přednášek P1-P7</a>]]></description><link>stao/příprava-na-zápočet/stao_z04-příklady-ze-cvičení-v1-v8.html</link><guid isPermaLink="false">STAO/Příprava na zápočet/STAO_Z04 Příklady ze cvičení V1-V8.md</guid><pubDate>Wed, 09 Dec 2026 00:01:35 GMT</pubDate></item><item><title><![CDATA[STAO_Z03 Příklady učitele U1-U3]]></title><description><![CDATA[Podle autora PDF mu je napsal učitel ke zkoušce. ← <a class="internal-link" href="stao/příprava-na-zápočet/stao_z00-příprava-na-zápočet-–-přehled.html" data-href="STAO_Z00 Příprava na zápočet – přehled" target="_self" rel="noopener nofollow">STAO_Z00 Příprava na zápočet – přehled</a>V 5 m od zdroje naměřeno: 500 Hz 63,7 dB; 1000 Hz 63,1 dB; 2000 Hz 65,8 dB. Urči ve 20 m (volné pole, stejný zdroj). ani nejsou zadané – vyruší se.Řešení dB (4× vzdálenost = −12 dB)
+Místnost 5 × 4 × 3 m, s. a) Celková pohltivost (Sabine)? b) s 15 žáky, m²?Řešení m³
+a) b) m² → (zhruba poloviční)
+Dělicí stěna m², dB ( doplnil autor PDF – v poznámkách byla jen plocha). a) Plocha kruhového otvoru ⌀ 30 mm? b) stěny s otvorem ()? c) Max. , i kdyby stěna byla dokonale neprůzvučná?Řešení
+a) m²
+b) c) → i malý otvor omezí na ≈ 42 dB.
+<br>Předchozí: <a class="internal-link" href="stao/příprava-na-zápočet/stao_z02-vzorový-test-t1-t6.html" data-href="STAO_Z02 Vzorový test T1-T6" target="_self" rel="noopener nofollow">STAO_Z02 Vzorový test T1-T6</a> · Další: <a class="internal-link" href="stao/příprava-na-zápočet/stao_z04-příklady-ze-cvičení-v1-v8.html" data-href="STAO_Z04 Příklady ze cvičení V1-V8" target="_self" rel="noopener nofollow">STAO_Z04 Příklady ze cvičení V1-V8</a>]]></description><link>stao/příprava-na-zápočet/stao_z03-příklady-učitele-u1-u3.html</link><guid isPermaLink="false">STAO/Příprava na zápočet/STAO_Z03 Příklady učitele U1-U3.md</guid><pubDate>Wed, 09 Dec 2026 00:01:35 GMT</pubDate></item><item><title><![CDATA[STAO_Z02 Vzorový test T1-T6]]></title><description><![CDATA[Stejný test jako <a class="internal-link" href="stao/příklady/stao_zt-vzorový-zápočtový-test.html" data-href="STAO_ZT Vzorový zápočtový test" target="_self" rel="noopener nofollow">STAO_ZT Vzorový zápočtový test</a> (tam je podrobnější řešení a originální strany testu). Zkus ho na 30 minut. ← <a class="internal-link" href="stao/příprava-na-zápočet/stao_z00-příprava-na-zápočet-–-přehled.html" data-href="STAO_Z00 Příprava na zápočet – přehled" target="_self" rel="noopener nofollow">STAO_Z00 Příprava na zápočet – přehled</a>Schéma bytu v 10. NP. Urči, které místnosti jsou obytné z hlediska proslunění a které jsou prosluněné. Volná krajina, nic nestíní. Poloha 50,1° s. š., 16° v. d. Sever změřen buzolou (šipka, 30°).<br><img alt="STAO_Z T1 Schéma bytu.png" src="stao/prilohy/stao_z-t1-schéma-bytu.png" target="_self">Řešení Obytné: kuchyň ≥ 12 m², ostatní ≥ 8 m² → kuchyň 12,0, obývák 25, pracovna 12, dětský 16, ložnice 20 m² → 5 obytných. WC, koupelna, chodba ne.
+Orientace: sever 30° od svislice doleva dolů → horní fasáda (kuchyň, obývák) k jihu, dolní k severu → dolní se neprosluní.
+Okno (ČSN ≥ 1/10 podlahy): 1,5 × 1,5 = 2,25 m². Kuchyň potřebuje 1,2 ✓, obývák 2,5 ✗ (jen ČSN; EN požadavek 1/10 nemá).
+λ a konvergence se nepoužijí (buzola). 5 obytných; prosluněna kuchyň (EN i ČSN) a obývák (jen EN). v bodě A v exteriéru těsně u paty objektu (volně stojící, výška 35 m).<br><img alt="STAO_Z T2 Schéma objektu.png" src="stao/prilohy/stao_z-t2-schéma-objektu.png" target="_self">Řešení
+Bod venku → . Fasáda zakryje polovinu oblohové hemisféry, druhá polovina je volná (odsazené křídlo ji nestíní). .
+Z hlediska zrakové pohody se normují požadavky na: a) minimální plochu otvoru, b) úroveň denního osvětlení, c) funkci interiéru, d) činitel prostupu světla.Řešení
+b) – úroveň denního osvětlení (dále výhled, proslunění, oslnění).
+Praga V3S na odrazivém terénu, v 10 m naměřeno dB v pásmu 500 Hz. Urči .Řešení dB; , m klesl z 2 s na 1 s, po úpravě . Původní ? a) 0 b) 0,25 c) 0,50 d) 0,75 e) 1,00Řešení → → → b)
+Potřeba dB; vedle dB. Pokoje 4 × 3 × 2,7 m, delší cihlová stěna 150 mm, dB, , vše 1000 Hz.Řešení m²; m² → m² → nesplněno. (Tloušťka 150 mm je zbytečný údaj.)
+<br>Předchozí: <a class="internal-link" href="stao/příprava-na-zápočet/stao_z01-test-z-paměti-m1-m6.html" data-href="STAO_Z01 Test z paměti M1-M6" target="_self" rel="noopener nofollow">STAO_Z01 Test z paměti M1-M6</a> · Další: <a class="internal-link" href="stao/příprava-na-zápočet/stao_z03-příklady-učitele-u1-u3.html" data-href="STAO_Z03 Příklady učitele U1-U3" target="_self" rel="noopener nofollow">STAO_Z03 Příklady učitele U1-U3</a>]]></description><link>stao/příprava-na-zápočet/stao_z02-vzorový-test-t1-t6.html</link><guid isPermaLink="false">STAO/Příprava na zápočet/STAO_Z02 Vzorový test T1-T6.md</guid><pubDate>Wed, 09 Dec 2026 00:01:34 GMT</pubDate><enclosure url="." length="0" type="false"/><content:encoded>&lt;figure&gt;&lt;img src=&quot;.&quot;&gt;&lt;/figure&gt;</content:encoded></item><item><title><![CDATA[STAO_Z01 Test z paměti M1-M6]]></title><description><![CDATA[Rekonstrukce cizího testu z paměti – obrázek i čísla jsou podle autora jen ukázková, postupy odpovídají zadaným typům úloh. ← <a class="internal-link" href="stao/příprava-na-zápočet/stao_z00-příprava-na-zápočet-–-přehled.html" data-href="STAO_Z00 Příprava na zápočet – přehled" target="_self" rel="noopener nofollow">STAO_Z00 Příprava na zápočet – přehled</a>V diagramu zastínění (úloha 1 – proslunění) je zakreslen stínící objekt. Urči, kdy dopadá přímé sluneční záření do KB a jak dlouho celkem. Sever je nahoře vpravo, převýšení stínícího objektu nad KB je 15 m (v M 1:500 = 30 mm → křivka č. 3).
+V testu byl stejný diagram, jen s jiným stínícím objektem; tady je příklad z přednášky.<br><img alt="STAO_P1 Diagram zastínění - vyřešený příklad.png" src="stao/prilohy/stao_p1-diagram-zastínění-vyřešený-příklad.png" target="_self">Řešení Paprsky se do KB dostanou jen v úhlu mezi spojnicemi KB–ostění (fialová oblast je mimo) → hodinové křivky dávají vstup 8:35, výstup 15:25.
+Převýšení 15 m v M 1:500 = 30 mm → křivka č. 3.
+Stíní ta část objektu, která leží mezi KB a křivkou č. 3 (tmavě modrá); hodinové čáry přes ni jsou zastíněné.
+<br>Slunce svítí 8:35–9:55 (80 min) a 13:45–15:25 (100 min). Celkem 180 min ≥ 90 min → vyhovuje (EN 17037). Viz i <a class="internal-link" href="stao/příklady/stao_p1-proslunění.html" data-href="STAO_P1 Proslunění" target="_self" rel="noopener nofollow">STAO_P1 Proslunění</a>.
+, , sklon (úhel) . Zasklení tvoří 70 % otvoru (), jedna tabule , okno má trojsklo. (Elevační úhel ani nebyly zadány.)Řešení (podle PDF) · (, nezadáno) nezadáno → : <br>Moje poznámka
+U svislého okna je úhel těžišťové osy od normály roven elevačnímu úhlu (, viz <a class="internal-link" href="stao/příklady/stao_p2-činitel-denní-osvětlenosti.html" data-href="STAO_P2 Činitel denní osvětlenosti" target="_self" rel="noopener nofollow">STAO_P2 Činitel denní osvětlenosti</a>). jde tedy dopočítat: → . V testu bych napsal tuto variantu a uvedl předpoklad.
+V místnosti je lx, což odpovídá . Jaká je venku?Řešení V m (stejné pro obě místa) naměřeno v pásmech 125–4000 Hz: dB. Urči v m (případně v pásmech).Řešení dB → dB Kratší: dB v 5 m → dB (útlum vzdáleností je ve všech pásmech stejný).
+Místnost 8 × 6 × 3 m, stěny a strop , podlaha , zdroj dB. Urči a) a , b) podle Eyringa (a Sabina), c) v poli odražených vln.Řešení m³; stěny 84 m², strop 48 m², podlaha 48 m² → m²
+a) m², b) ; s
+c) Hladina kročejového zvuku je veličina, která vyjadřuje: a) vzduchovou neprůzvučnost, b) zvukovou izolaci – kročejovou neprůzvučnost (další možnosti si autor nepamatoval).Řešení
+b) – kročejová neprůzvučnost stropu (, , měřeno normalizovaným klepadlem). Nižší hodnota = lepší izolace. , m²; .
+<br>Další: <a class="internal-link" href="stao/příprava-na-zápočet/stao_z02-vzorový-test-t1-t6.html" data-href="STAO_Z02 Vzorový test T1-T6" target="_self" rel="noopener nofollow">STAO_Z02 Vzorový test T1-T6</a>]]></description><link>stao/příprava-na-zápočet/stao_z01-test-z-paměti-m1-m6.html</link><guid isPermaLink="false">STAO/Příprava na zápočet/STAO_Z01 Test z paměti M1-M6.md</guid><pubDate>Wed, 09 Dec 2026 00:01:34 GMT</pubDate><enclosure url="." length="0" type="false"/><content:encoded>&lt;figure&gt;&lt;img src=&quot;.&quot;&gt;&lt;/figure&gt;</content:encoded></item><item><title><![CDATA[STAO_Z00 Příprava na zápočet – přehled]]></title><description><![CDATA[Cizí zdroj – nejspíš vytvořený jinou AI
+PDF <a class="internal-link" href="stao/příprava-na-zápočet/stao_priprava_na_zapocet.html" data-href="stao_priprava_na_zapocet.pdf" target="_self" rel="noopener nofollow">stao_priprava_na_zapocet.pdf</a> napsal někdo jiný pro sebe („můj test“, „učitel ti napsal“). Výpočty jsem přepočítal – téměř vše sedí, chyby a sporná místa jsou označená blokem [!bug] přímo u příkladu a shrnutá níže. M1–M6 = rekonstrukce cizího testu z paměti, čísla jsou podle autora jen ukázková.
+U3 má hodnotu dB doplněnou autorem, C1–C3 jsou jeho vlastní čísla.
+T1–T6 a V1–V8 jsou převzaté ze skutečných podkladů → máš je i ve vlastních poznámkách. Řešení jsou u každého příkladu sbalená (Řešení) – nejdřív počítej, pak rozklikni.
+Vzorový test T1–T6 na čas 30 min → oprav podle řešení.
+Příklady učitele a z přednášek (U, P), pak F u vzorců, které nejdou.
+Teorie – nejdřív všechny otázky, pak klíč; ke špatným se vrať v přednášce.
+Večer znovu T1–T6 bez koukání.
+<br>Hodnocení testu
+4 příklady po 2 b + 2 teoretické otázky po 1 b, boduje se po 0,25 b, zápočet od 5,25 b. Vzorce dostaneš (vzorečkovník = str. 6 vzorového testu, viz <a class="internal-link" href="stao/stao_vzorečkovník.html" data-href="STAO_Vzorečkovník" target="_self" rel="noopener nofollow">STAO_Vzorečkovník</a>).
+Teorie (S1–S17, A1–A19): klíč odpovídá přednáškám (ověřeno mj. „podle EN stačí 1 KB“ a „ pro difúzní dopad“).<br>Souvisí: <a class="internal-link" href="stao/stao.html" data-href="STAO" target="_self" rel="noopener nofollow">STAO</a> · <a class="internal-link" href="stao/příklady/stao_příklady-–-přehled.html" data-href="STAO_Příklady – přehled" target="_self" rel="noopener nofollow">STAO_Příklady – přehled</a> · <a class="internal-link" href="stao/stao_vzorečkovník.html" data-href="STAO_Vzorečkovník" target="_self" rel="noopener nofollow">STAO_Vzorečkovník</a>]]></description><link>stao/příprava-na-zápočet/stao_z00-příprava-na-zápočet-–-přehled.html</link><guid isPermaLink="false">STAO/Příprava na zápočet/STAO_Z00 Příprava na zápočet – přehled.md</guid><pubDate>Wed, 09 Dec 2026 00:01:34 GMT</pubDate></item><item><title><![CDATA[STAO_P6 Šíření zvuku mezi místnostmi]]></title><description><![CDATA[Teorie: <a class="internal-link" href="stao/akustika/stao_a04-vzduchová-neprůzvučnost.html" data-href="STAO_A04 Vzduchová neprůzvučnost" target="_self" rel="noopener nofollow">STAO_A04 Vzduchová neprůzvučnost</a> · vzorce: <a class="internal-link" href="stao/stao_vzorečkovník.html" data-href="STAO_Vzorečkovník" target="_self" rel="noopener nofollow">STAO_Vzorečkovník</a>Cesty přenosu zvuku: 1 přímá (dělicí konstrukcí), 2 boční (navazujícími konstrukcemi), 3 nepřímá (vzduchem – šachty, podhledy), 4 akustické mosty. V laboratoři jen cesta 1 → ; na stavbě všechny → . Zjednodušeně dB.
+Zdroj: 124stao_loha6.pdf (Nováček), slajd 6.
+<br><img alt="STAO_P6 Zadání - příklad 1.png" src="stao/prilohy/stao_p6-zadání-příklad-1.png" target="_self">630 Hz: dB, dB, s, m², m³.
+<br><img alt="STAO_P6 Zadání - příklad 2.png" src="stao/prilohy/stao_p6-zadání-příklad-2.png" target="_self">SDK 12,5 mm: kg/m³, m/s, . Lehké tenké desky mají vysoko (≈ 2–3 kHz) → propad neprůzvučnosti v oblasti řeči; těžké tlusté stěny mají nízko (≈ 100 Hz).
+<br><img alt="STAO_P6 Wattersova metoda - oblasti.png" src="stao/prilohy/stao_p6-wattersova-metoda-oblasti.png" target="_self">
+Kritický kmitočet , plošná hmotnost .
+Celkový ztrátový činitel (doplnění z Nováčkovy úlohy):
+kde = střední kmitočet 1/3-okt. pásma, ve kterém leží (nebo ). (Vychytil v A3 počítá přímo se zadaným : železobeton 0,08, lehčený beton 0,007.)
+Vodorovné souřadnice: , (počet oktáv A→B), , .
+Svislé souřadnice: , .
+V 1/3-oktávách 100–3150 (5000) Hz: Ztrátový činitel ovlivňuje šířku i úroveň prodlevy (větší → užší a výše položená prodleva). Převod na oktávy (3 třetiny v oktávě): Ve slajdu i Vychytilově zadání je vzorec zapsán bez minusů – správně se průměrují průzvučnosti , ne hladiny. Výsledek je vždy blíž nejnižší z tří hodnot.<br>Zadání ze slajdů (124stao_loha6.pdf, slajd 7)
+<img alt="STAO_P6 Zadání domácí úlohy.png" src="stao/prilohy/stao_p6-zadání-domácí-úlohy.png" target="_self">
+<br>Zadání
+Kancelář 7 × 3 × 4 m (d × š × v) sousedí s dílnou z <a class="internal-link" href="stao/příklady/stao_p5-šíření-zvuku-v-místnosti.html" data-href="STAO_P5 Šíření zvuku v místnosti" aria-label="STAO_P5 Šíření zvuku v místnosti" data-tooltip-position="top" target="_self" rel="noopener nofollow">úlohy 5</a> (bez podhledu). m². Dělicí stěna 7 × 4 m → m². Materiál (jméno K–O): lehčený beton kg/m³, m/s, ; tloušťka (příjmení K–O) m. Zařízení v dílně běží 3 h ze směny.
+Příklad výpočtu: 250 Hz (III.): dB; 1000 Hz (IV.): dB.Závěr
+V kanceláři je od zařízení v dílně dB → splní i přísný limit 50 dB pro práci náročnou na pozornost. Rozhoduje pásmo 250 Hz – leží těsně za kritickým kmitočtem stěny (prodleva + nízké ) a dílna je tam hlučná.
+Vychytilova varianta (A3)
+Místnost příjmu má stejné parametry jako dílna (tedy = dílny v daném pásmu, ne 10 m²) a je plocha dělicí stěny. Zápis výpočtu: obecný vzorec → dosazení → výsledek; u 1/3-oktáv stačí obecný vzorec + tabulka, jinak úloha není uznána.
+<br>Souvisí: <a class="internal-link" href="stao/příklady/stao_příklady-–-přehled.html" data-href="STAO_Příklady – přehled" target="_self" rel="noopener nofollow">STAO_Příklady – přehled</a> · předchozí <a class="internal-link" href="stao/příklady/stao_p5-šíření-zvuku-v-místnosti.html" data-href="STAO_P5 Šíření zvuku v místnosti" target="_self" rel="noopener nofollow">STAO_P5 Šíření zvuku v místnosti</a> · <a class="internal-link" href="stao/příklady/stao_zt-vzorový-zápočtový-test.html" data-href="STAO_ZT Vzorový zápočtový test" target="_self" rel="noopener nofollow">STAO_ZT Vzorový zápočtový test</a>]]></description><link>stao/příklady/stao_p6-šíření-zvuku-mezi-místnostmi.html</link><guid isPermaLink="false">STAO/Příklady/STAO_P6 Šíření zvuku mezi místnostmi.md</guid><pubDate>Tue, 08 Dec 2026 23:47:36 GMT</pubDate><enclosure url="." length="0" type="false"/><content:encoded>&lt;figure&gt;&lt;img src=&quot;.&quot;&gt;&lt;/figure&gt;</content:encoded></item><item><title><![CDATA[STAO_P5 Šíření zvuku v místnosti]]></title><description><![CDATA[Teorie: <a class="internal-link" href="stao/akustika/stao_a03-šíření-zvuku-v-uzavřeném-prostoru.html" data-href="STAO_A03 Šíření zvuku v uzavřeném prostoru" target="_self" rel="noopener nofollow">STAO_A03 Šíření zvuku v uzavřeném prostoru</a>, <a class="internal-link" href="stao/akustika/stao_a07-úvod-do-prostorové-akustiky.html" data-href="STAO_A07 Úvod do prostorové akustiky" target="_self" rel="noopener nofollow">STAO_A07 Úvod do prostorové akustiky</a> · vzorce: <a class="internal-link" href="stao/stao_vzorečkovník.html" data-href="STAO_Vzorečkovník" target="_self" rel="noopener nofollow">STAO_Vzorečkovník</a>Pojmy z úlohy Činitel zvukové pohltivosti – poměrná část dopadajícího výkonu, která se od povrchu neodrazí.
+Ekvivalentní pohltivá plocha – plocha fiktivního povrchu s , který pohltí stejně jako daný povrch; celková . Referenční pro obytné místnosti m².
+Střední činitel pohltivosti – vážený průměr (váhy = plochy). Zdroj: 124sfa_loha5.pdf (Nováček), slajd 4.
+<br><img alt="STAO_P5 Zadání - příklad 1.png" src="stao/prilohy/stao_p5-zadání-příklad-1.png" target="_self">Místnost 4 × 5 × 3 m, všechny povrchy , zdroj dB (125 Hz). V „ozvěnové“ místnosti je hladina vyšší než !
+<br><img alt="STAO_P5 Zadání - příklad 2.png" src="stao/prilohy/stao_p5-zadání-příklad-2.png" target="_self">Do místnosti přijde 20 osob, m²/os.
+<br>Zadání ze slajdů (124sfa_loha5.pdf, slajdy 5–7)
+<img alt="STAO_P5 Zadání domácí úlohy - text.png" src="stao/prilohy/stao_p5-zadání-domácí-úlohy-text.png" target="_self"><br>
+<img alt="STAO_P5 Zadání domácí úlohy - vstupní hodnoty.png" src="stao/prilohy/stao_p5-zadání-domácí-úlohy-vstupní-hodnoty.png" target="_self"><br>
+<img alt="STAO_P5 Zadání domácí úlohy - činitele pohltivosti.png" src="stao/prilohy/stao_p5-zadání-domácí-úlohy-činitele-pohltivosti.png" target="_self">
+Zadání
+Dílna 12 × 7 m, v. 4 m. V delší stěně 6 oken 1,5 × 2,0 m (dvojité zasklení), v kratší stěně prosklené dveře 1,5 × 2,0 m. Podlaha beton, stěny a strop omítka. Zařízení dB běží 3 h, ostatní stroje dávají dB po celou směnu. Spočítej v poli odražených vln bez/s pohltivým podhledem a dobu dozvuku. Limit pro pracoviště 85 dB. Činitele pohltivosti (tabulka Puškáš):Během chodu zařízení se přičte ostatní hluk: dB (60 dB je o 30 dB nižší → maskováno, nic nepřidá).
+Závěr
+Bez úprav dB → pracoviště je rizikové (limit 85 dB). Pohltivý podhled zvýší zhruba 4–10× → hladina klesne o ≈ 9 dB na 76,1 dB ✓, doba dozvuku z ~6 s na ~0,5–1 s.
+Snížení hladiny akustickou úpravou: – desetinásobek = −10 dB. Úprava ale působí jen na pole odražených vln – blízko stroje (uvnitř ) se hladina nezmění.
+Sabine × Eyring
+Pro malé (&lt; 0,2) vycházejí skoro stejně; při větší pohltivosti dává Sabine větší (nadhodnocuje) → použij Eyringa. jen pro malé .
+Doplnění z Vychytilova zadání Má 2 zdroje s časy , : nejprve ekvivalentní hladina výkonu , pak v každém pásmu, pak a součet.
+Do závěru: max. a v jakém pásmu; nejmenší ; co z výsledku plyne pro zaměstnavatele (rizikové pracoviště → opatření, OOPP, měření, lékařské prohlídky) a zaměstnance (chrániče sluchu).
+Další limit NV 272/2011: pracoviště náročné na pozornost a soustředění / tvůrčí práce → dB. <br>Souvisí: <a class="internal-link" href="stao/příklady/stao_příklady-–-přehled.html" data-href="STAO_Příklady – přehled" target="_self" rel="noopener nofollow">STAO_Příklady – přehled</a> · předchozí <a class="internal-link" href="stao/příklady/stao_p4-šíření-zvuku-venku.html" data-href="STAO_P4 Šíření zvuku venku" target="_self" rel="noopener nofollow">STAO_P4 Šíření zvuku venku</a> · další <a class="internal-link" href="stao/příklady/stao_p6-šíření-zvuku-mezi-místnostmi.html" data-href="STAO_P6 Šíření zvuku mezi místnostmi" target="_self" rel="noopener nofollow">STAO_P6 Šíření zvuku mezi místnostmi</a>]]></description><link>stao/příklady/stao_p5-šíření-zvuku-v-místnosti.html</link><guid isPermaLink="false">STAO/Příklady/STAO_P5 Šíření zvuku v místnosti.md</guid><pubDate>Tue, 08 Dec 2026 23:47:36 GMT</pubDate><enclosure url="." length="0" type="false"/><content:encoded>&lt;figure&gt;&lt;img src=&quot;.&quot;&gt;&lt;/figure&gt;</content:encoded></item><item><title><![CDATA[STAO_P3 Množství a kvalita denního světla]]></title><description><![CDATA[Teorie: <a class="internal-link" href="stao/osvětlení/stao_o04-příspěvek-denního-světla.html" data-href="STAO_O04 Příspěvek denního světla#4. Požadavky – ČSN EN 17037" target="_self" rel="noopener nofollow">STAO_O04 Příspěvek denního světla &gt; 4. Požadavky – ČSN EN 17037</a> · navazuje na <a class="internal-link" href="stao/příklady/stao_p2-činitel-denní-osvětlenosti.html" data-href="STAO_P2 Činitel denní osvětlenosti" target="_self" rel="noopener nofollow">STAO_P2 Činitel denní osvětlenosti</a><br>Zadání ze slajdů (124stao_loha3b.pdf, slajd 1)
+<img alt="STAO_P3 Zadání úlohy 3.png" src="stao/prilohy/stao_p3-zadání-úlohy-3.png" target="_self">
+Varianta 1 – graficky přes plochy
+Z vypočtených v řadách (u okna → zadní stěna) nakreslíš v řezu průběh a najdeš, kde protíná 2,0 % a 0,7 %.
+V půdorysu vykreslíš izofoty 2,0 % a 0,7 %.
+Změříš plochy: , ; .
+<br>Slajdy – varianta 1 (slajdy 2–3)
+<img alt="STAO_P3 Řešení var. 1 - izofoty.png" src="stao/prilohy/stao_p3-řešení-var.-1-izofoty.png" target="_self"><br>
+<img alt="STAO_P3 Řešení var. 1 - plochy.png" src="stao/prilohy/stao_p3-řešení-var.-1-plochy.png" target="_self">
+Varianta 2 – odhad hodnot v celé síti (Excel)
+Tabulka se spočtenými body (3 řady × 3 body).
+Řady rovnoběžné s oknem proložíš polynomem 2. st. (spojnice trendu, rovnice) a dopočítáš chybějící sloupce.
+Řady kolmé na okno proložíš mocninnou spojnicí a dopočítáš mezilehlé řádky.
+COUNTIF(rozsah;"&gt;=2") / POČET(rozsah) → % bodů s .
+COUNTIF(rozsah;"&gt;=0,7") / POČET(rozsah) → % bodů s .
+MIN(rozsah) / MAX(rozsah) → .
+<br>Slajdy – varianta 2 (slajdy 4–6)
+<img alt="STAO_P3 Řešení var. 2 - kroky 1 a 2.png" src="stao/prilohy/stao_p3-řešení-var.-2-kroky-1-a-2.png" target="_self"><br>
+<img alt="STAO_P3 Řešení var. 2 - krok 3.png" src="stao/prilohy/stao_p3-řešení-var.-2-krok-3.png" target="_self"><br>
+<img alt="STAO_P3 Řešení var. 2 - kroky 4 až 6.png" src="stao/prilohy/stao_p3-řešení-var.-2-kroky-4-až-6.png" target="_self">
+Spočtené body (řada 1 u okna, řada 9 u zadní stěny; sloupce A, H, N):Řada 1 proložena (kontrola: → ✓). Po doplnění celé sítě 15 × 9 = 135 bodů:Vyhodnocení
+: řady 1–3 celé () + řada 4 sloupce E–J (7) = 52 bodů → ✗
+: 135 / 135 = 100 % ≥ 95 % ✓ ✗
+Závěr
+Cílový činitel denní osvětlenosti je zajištěn jen v 38,5 % KB (&lt; 50 %) → učebna z hlediska příspěvku denního světla nevyhovuje (minimální je splněn ve 100 % KB). Rovnoměrnost → nevyhovuje (u okna je moc světla, vzadu málo – typické pro hlubokou místnost s bočním osvětlením).
+Možné úpravy: vyšší nadpraží / okno až ke stropu, světlejší povrchy, horní (střešní) světlo, světlovody / světlíky, menší hloubka místnosti.
+<br>Souvisí: <a class="internal-link" href="stao/příklady/stao_příklady-–-přehled.html" data-href="STAO_Příklady – přehled" target="_self" rel="noopener nofollow">STAO_Příklady – přehled</a> · předchozí <a class="internal-link" href="stao/příklady/stao_p2-činitel-denní-osvětlenosti.html" data-href="STAO_P2 Činitel denní osvětlenosti" target="_self" rel="noopener nofollow">STAO_P2 Činitel denní osvětlenosti</a> · další <a class="internal-link" href="stao/příklady/stao_p4-šíření-zvuku-venku.html" data-href="STAO_P4 Šíření zvuku venku" target="_self" rel="noopener nofollow">STAO_P4 Šíření zvuku venku</a>]]></description><link>stao/příklady/stao_p3-množství-a-kvalita-denního-světla.html</link><guid isPermaLink="false">STAO/Příklady/STAO_P3 Množství a kvalita denního světla.md</guid><pubDate>Tue, 08 Dec 2026 23:47:36 GMT</pubDate><enclosure url="." length="0" type="false"/><content:encoded>&lt;figure&gt;&lt;img src=&quot;.&quot;&gt;&lt;/figure&gt;</content:encoded></item><item><title><![CDATA[STAO_P2 Činitel denní osvětlenosti]]></title><description><![CDATA[Teorie: <a class="internal-link" href="stao/osvětlení/stao_o04-příspěvek-denního-světla.html" data-href="STAO_O04 Příspěvek denního světla#7. Výpočet činitele denní osvětlenosti" target="_self" rel="noopener nofollow">STAO_O04 Příspěvek denního světla &gt; 7. Výpočet činitele denní osvětlenosti</a> · vzorce: <a class="internal-link" href="stao/stao_vzorečkovník.html" data-href="STAO_Vzorečkovník" target="_self" rel="noopener nofollow">STAO_Vzorečkovník</a><br>Zadání ze slajdů (2. úloha.pdf, slajdy 1–4)
+<img alt="STAO_P2 Zadání úlohy 2 - kontrolní body.png" src="stao/prilohy/stao_p2-zadání-úlohy-2-kontrolní-body.png" target="_self"><br>
+<img alt="STAO_P2 Zadání úlohy 2 - rozměry místnosti.png" src="stao/prilohy/stao_p2-zadání-úlohy-2-rozměry-místnosti.png" target="_self"><br>
+<img alt="STAO_P2 Zadání úlohy 2 - stínící překážka.png" src="stao/prilohy/stao_p2-zadání-úlohy-2-stínící-překážka.png" target="_self"><br>
+<img alt="STAO_P2 Zadání úlohy 2 - vstupní hodnoty.png" src="stao/prilohy/stao_p2-zadání-úlohy-2-vstupní-hodnoty.png" target="_self"> Místnost: šířka a hloubka podle písmen jména, světlá výška 3,3 m, výška okna 1,8 m, zasklení trojsklo .
+Před oknem průběžná stínící překážka, atika 10 m nad podlahou místnosti, odstup podle zadání.
+Srovnávací rovina 0,85 m nad podlahou, bez pásu 0,5 m u stěn; síť 0,5 × 0,5 m; počítá se v 9 KB (rohová pole, střed u okna a u zadní stěny, krajní pole v půlce hloubky, střed místnosti).
+<br><img alt="STAO_P2 Daniljuk - oblohová složka.png" src="stao/prilohy/stao_p2-daniljuk-oblohová-složka.png" target="_self">Postup:
+Řez (M 1:50): z KB vedeš paprsky na horní hranu okna a na horní hranu překážky (spodní hranici viditelné oblohy). Přiložíš Daniljukovu síť pro řez (střed do KB) a odečteš dílky: .
+Těžišťová osa – paprsek, který půlí počet dílků (). Úhloměrem změříš: – elevační úhel osy nad vodorovnou → , – úhel osy od normály zasklení → (u svislého okna ). Na těžišťovou osu vyneseš vzdálenost (KB → okno podél osy) a přeneseš ji do půdorysu → bod (= ).
+Půdorys: z paprsky na ostění okna, přiložíš síť pro půdorys → (dílky vlevo + vpravo od osy).
+Kontrola: celá obloha = dílků = 10 000 → . Svislé okno „vidí“ max. polovinu řezu ().<br><img alt="STAO_P2 Daniljuk - vnější odražená složka.png" src="stao/prilohy/stao_p2-daniljuk-vnější-odražená-složka.png" target="_self">Stejně jako , ale pro výseč, kterou z KB přes okno vidíš překážku (od spodní hrany okna / paty po horní hranu překážky): , půdorys . Používá se (bez ) a bez . – vzdálenost KB od zadní stěny (protilehlé oknu), – hloubka místnosti. → u zadní stěny .<br><img alt="STAO_P2 BRS nomogram - postup.png" src="stao/prilohy/stao_p2-brs-nomogram-postup.png" target="_self">Postup v nomogramu (stejně pro i ):
+na levé stupnici vyneseš (; = podlaha + strop + všechny stěny vč. oken),
+na pravé stupnici vyneseš (= 0,5) a bod 1 s ním spojíš → průsečík s pomocnou osou,
+na pravé stupnici najdeš úhel zastínění (stupnice navazuje pod ),
+bod spojíš přes průsečík na pomocné ose až na levou stupnici → odečteš (resp. na druhém nomogramu).
+Úhel zastínění = elevační úhel horní hrany překážky měřený ze středu okna.Počty dílků jsou převzaty z ukázky na slajdech a úhel / hodnoty z nomogramu jsou ilustrativní – ve své úloze je odečti z vlastního výkresu. Smysl příkladu je ukázat dosazení a řád výsledků.Vstup: místnost 5,5 × 4,5 m (š × hl.), v. 3,3 m, okno 4,5 × 1,8 m, parapet 0,9 m, překážka 23 m (atika 10 m), , ; KB ve vzdálenosti m od zadní stěny.
+Odečteno: , , ; , .Činitele prostupu
+Oblohová složka
+Vnější odražená složka
+Vnitřní odražená složka
+Z nomogramů (ilustrativně) , :
+Celkem: <br><img alt="STAO_P2 Tabulka výsledků - šablona.png" src="stao/prilohy/stao_p2-tabulka-výsledků-šablona.png" target="_self"><br><img alt="STAO_ZT Vzorový test - strana 1.png" src="stao/prilohy/stao_zt-vzorový-test-strana-1.png" target="_self">Zadání: Urči oblohovou složku v bodě A těsně u paty fasády (objekt v. 35 m, ve tvaru L).Řešení:
+Bod je venku → žádné zasklení: .
+V půdorysu bod leží na líci fasády → vidí celých 180° → . Zalomené křídlo L je ustoupené za rovinou fasády, do této poloroviny nezasahuje.
+V řezu fasáda zakryje celou oblohu za bodem → bod vidí oblohu od horizontu po zenit na jedné straně → .
+Bod tedy vidí přesně polovinu oblohy. Obloha CIE je rotačně souměrná kolem zenitu → polovina oblohy dává přesně polovinu (v Daniljukově zápisu ).
+Výška budovy (35 m) ani půdorysné rozměry (25 m) nejsou potřeba – „k řešení nemusí být potřeba všechny zadané údaje“.<br>Souvisí: <a class="internal-link" href="stao/příklady/stao_příklady-–-přehled.html" data-href="STAO_Příklady – přehled" target="_self" rel="noopener nofollow">STAO_Příklady – přehled</a> · předchozí <a class="internal-link" href="stao/příklady/stao_p1-proslunění.html" data-href="STAO_P1 Proslunění" target="_self" rel="noopener nofollow">STAO_P1 Proslunění</a> · další <a class="internal-link" href="stao/příklady/stao_p3-množství-a-kvalita-denního-světla.html" data-href="STAO_P3 Množství a kvalita denního světla" target="_self" rel="noopener nofollow">STAO_P3 Množství a kvalita denního světla</a>]]></description><link>stao/příklady/stao_p2-činitel-denní-osvětlenosti.html</link><guid isPermaLink="false">STAO/Příklady/STAO_P2 Činitel denní osvětlenosti.md</guid><pubDate>Tue, 08 Dec 2026 23:47:36 GMT</pubDate><enclosure url="." length="0" type="false"/><content:encoded>&lt;figure&gt;&lt;img src=&quot;.&quot;&gt;&lt;/figure&gt;</content:encoded></item><item><title><![CDATA[STAO_P4 Šíření zvuku venku]]></title><description><![CDATA[Teorie: <a class="internal-link" href="stao/akustika/stao_a01-úvod-do-akustiky-budov.html" data-href="STAO_A01 Úvod do akustiky budov" target="_self" rel="noopener nofollow">STAO_A01 Úvod do akustiky budov</a>, <a class="internal-link" href="stao/akustika/stao_a02-šíření-zvuku-ve-venkovním-prostoru.html" data-href="STAO_A02 Šíření zvuku ve venkovním prostoru" target="_self" rel="noopener nofollow">STAO_A02 Šíření zvuku ve venkovním prostoru</a> · vzorce: <a class="internal-link" href="stao/stao_vzorečkovník.html" data-href="STAO_Vzorečkovník" target="_self" rel="noopener nofollow">STAO_Vzorečkovník</a>
+Zdroj: 124stao_loha4.pdf (Nováček), slajdy 2–3.
+<br><img alt="STAO_P4 Zadání - příklad 1.png" src="stao/prilohy/stao_p4-zadání-příklad-1.png" target="_self">Zdroj dB nad zvukově odrazivou rovinou (), m, pásmo 125 Hz.
+<br><img alt="STAO_P4 Zadání - příklad 2.png" src="stao/prilohy/stao_p4-zadání-příklad-2.png" target="_self">Ve stejném místě druhý zdroj způsobí 50 dB: Rozdíl 4 dB → přičte se jen 1,5 dB. Dva stejné zdroje = +3 dB, stejných = .
+<br><img alt="STAO_P4 Zadání - příklad 3.png" src="stao/prilohy/stao_p4-zadání-příklad-3.png" target="_self"><br><img alt="STAO_P4 Zadání - příklad 4.png" src="stao/prilohy/stao_p4-zadání-příklad-4.png" target="_self">8 h směna: h při 57 dB, h při 55 dB, zbytek (3 h) ticho. Pozor: dělí se celou dobou (8 h), i když část doby je ticho.
+<br>Zadání ze slajdů (124stao_loha4.pdf, slajdy 4–5)
+<img alt="STAO_P4 Zadání domácí úlohy - text a schéma.png" src="stao/prilohy/stao_p4-zadání-domácí-úlohy-text-a-schéma.png" target="_self"><br>
+<img alt="STAO_P4 Zadání domácí úlohy - vstupní hodnoty.png" src="stao/prilohy/stao_p4-zadání-domácí-úlohy-vstupní-hodnoty.png" target="_self">
+Zadání
+Na střeše administrativní budovy (v. 15 m) je jednotka se 3 ventilátory, zdroj 2 m nad střechou. Rodinný dům ve vzdálenosti d = 76 m, posuzovaný bod (chráněný venkovní prostor) 7 m nad terénem, 2 m před fasádou. Clona na atice 3,3 m nad střechou, 1 m od zdroje. Posuď den/noc a stanov požadavek na obvodového pláště. Provoz po hodinách 1–24: 1 1 0 1 0 | 3 3 2 3 3 2 3 3 2 3 3 3 2 2 2 3 | 1 0 1
+<br><img alt="STAO_P4 Geometrie clony.png" src="stao/prilohy/stao_p4-geometrie-clony.png" target="_self">
+Den 6–22 h (16 h): stacionární zdroj se hodnotí za 8 nejhlučnějších souvislých hodin → okno 3 3 2 3 3 2 3 3 → h (3 vent.), h (2 vent.).
+Noc 22–6 h: nejhlučnější 1 hodina → 1 ventilátor celou hodinu.
+Limity (NV 272/2011 Sb.): den 50 dB, noc 40 dB (tónová složka → korekce −5 dB, tj. přísnější limit).
+Souřadnice (vodorovně od zdroje; výška nad terénem): zdroj , hrana clony , příjemce .
+( – zdroj na střeše = odrazivá rovina; dB podle slajdu úlohy)Útlum clonou roste s kmitočtem (vyšší → větší ) – nízké kmitočty clona „obtéká“. Proto clona sníží jen o cca 24 dB, i když na 4 kHz tlumí 28,5 dB. dB (odraz od fasády), zaokrouhlit na celé dB:Musí platit (nebo ).Závěr
+Bez clony jsou limity překročeny ve dne i v noci. Clona výšky 3,3 m na atice zajistí splnění denního limitu, ale v noci je stále překročen o 3,3 dB → nutné další opatření (vyšší clona / clona blíž ke zdroji, tišší ventilátor, kryt jednotky, vypnutí v noci).
+Doplnění z Vychytilova zadání (stejná úloha, jiný formát) Do výpočtu se zahrnuje i hluk pozadí : tichý interval , hlučný interval a pak .
+Maskování: je-li rozdíl hladin ≥ 10 dB, slabší zvuk se „ztratí“ (příspěvek &lt; 0,5 dB) – vyjádři, co co maskuje.
+V jeho verzi je a dB = korekce na odraz od fasády RD. <br>Souvisí: <a class="internal-link" href="stao/příklady/stao_příklady-–-přehled.html" data-href="STAO_Příklady – přehled" target="_self" rel="noopener nofollow">STAO_Příklady – přehled</a> · předchozí <a class="internal-link" href="stao/příklady/stao_p3-množství-a-kvalita-denního-světla.html" data-href="STAO_P3 Množství a kvalita denního světla" target="_self" rel="noopener nofollow">STAO_P3 Množství a kvalita denního světla</a> · další <a class="internal-link" href="stao/příklady/stao_p5-šíření-zvuku-v-místnosti.html" data-href="STAO_P5 Šíření zvuku v místnosti" target="_self" rel="noopener nofollow">STAO_P5 Šíření zvuku v místnosti</a>]]></description><link>stao/příklady/stao_p4-šíření-zvuku-venku.html</link><guid isPermaLink="false">STAO/Příklady/STAO_P4 Šíření zvuku venku.md</guid><pubDate>Tue, 08 Dec 2026 23:44:22 GMT</pubDate><enclosure url="." length="0" type="false"/><content:encoded>&lt;figure&gt;&lt;img src=&quot;.&quot;&gt;&lt;/figure&gt;</content:encoded></item><item><title><![CDATA[STAO_Příklady – přehled]]></title><description><![CDATA[Vypracováno z podkladů ke cvičení (Nováček – úlohy 1–6, Vychytil – zadání cvičení a vzorový zápočtový test). Vzorce: <a class="internal-link" href="stao/stao_vzorečkovník.html" data-href="STAO_Vzorečkovník" target="_self" rel="noopener nofollow">STAO_Vzorečkovník</a> · předmět: <a class="internal-link" href="stao/stao.html" data-href="STAO" target="_self" rel="noopener nofollow">STAO</a>
+<br><a class="internal-link" href="stao/příklady/stao_zt-vzorový-zápočtový-test.html" data-href="STAO_ZT Vzorový zápočtový test" target="_self" rel="noopener nofollow">STAO_ZT Vzorový zápočtový test</a> – všech 6 otázek s postupem (výsledky souhlasí s oficiálními: 5 obytných místností / 50,00 % / b / 120,2 dB / b / 34,7 dB, ne) → před výpočtem odečíst (500 Hz: ). nad odrazivým terénem / na střeše. se dělí celou dobou hodnocení (8 h, 1 h), i když zdroj běží kratší dobu.
+Sever z buzoly → žádná meridiánová konvergence.
+Kuchyň je obytná až od 12 m²; ČSN 73 4301 chce okno ≥ 1/10 podlahy, EN ne.
+KB venku → ; polovina oblohy = 50 %.
+U Sabina je = konst. (při stejném , ).
+Dělicí stěna – vybrat správnou plochu (zadání „delší stěna“).
+]]></description><link>stao/příklady/stao_příklady-–-přehled.html</link><guid isPermaLink="false">STAO/Příklady/STAO_Příklady – přehled.md</guid><pubDate>Sun, 06 Dec 2026 13:42:56 GMT</pubDate></item><item><title><![CDATA[STAO_ZT Vzorový zápočtový test]]></title><description><![CDATA[Pravidla testu 6 otázek / 30 min (≈ 5 min na otázku): 3 osvětlení + 3 akustika; v každé části 2 početní / graficko-početní (po 2 b) + 1 teoretická s výběrem (1 b).
+Boduje se po 0,25 b, max. 10 b, úspěch od 5,25 b. Části AKU / OSV se nehodnotí samostatně.
+Povoleno: psací potřeby + kalkulačka; <a class="internal-link" href="stao/stao_vzorečkovník.html" data-href="STAO_Vzorečkovník" aria-label="STAO_Vzorečkovník" data-tooltip-position="top" target="_self" rel="noopener nofollow">vzorečkovník</a> se rozdává. Mobil zakázán.
+Jeden opravný termín; při neúspěchu se opakuje celý test.
+Ne všechny zadané údaje jsou k řešení potřeba!
+Do tabulky „veličina / hodnota / jednotka“ vždy vyplň značku, číslo i jednotku. <br><img alt="STAO_ZT Vzorový test - strana 1.png" src="stao/prilohy/stao_zt-vzorový-test-strana-1.png" target="_self"><br><img alt="STAO_ZT Vzorový test - strana 2.png" src="stao/prilohy/stao_zt-vzorový-test-strana-2.png" target="_self">Výsledek: 5 obytných místností; prosluněna kuchyň (EN i ČSN) a obývací pokoj (jen EN).Postup:
+Obytné (≥ 8 m², kuchyň ≥ 12 m²): kuchyň 4 × 3 = 12 m², obývák 25 m², pracovna 12 m², dětský 16 m², ložnice 20 m² → 5. WC, koupelna, chodba ne.
+Sever měřen buzolou → meridiánová konvergence se nepočítá ( je nadbytečný údaj).
+Sever míří „dolů“ → horní fasáda (kuchyň, obývák) je orientovaná zhruba na JJV, dolní (pracovna, dětský, ložnice) na SSZ → dolní neprosluněné.
+Volná krajina → nic nestíní, okna na JJV mají Slunce 21. 3. (i 1. 3.) mnohem déle než 90 min.
+ČSN 73 4301 navíc chce okno ≥ 1/10 podlahové plochy: obývák 25 m² potřebuje ≥ 2,5 m², má jedno okno š. 1,5 m → nesplní → podle ČSN neprosluněný.
+<br>Podrobně: <a class="internal-link" href="stao/příklady/stao_p1-proslunění.html#Příklad 3 – byt v 10. NP (vzorový test, otázka 1)" data-href="STAO_P1 Proslunění#Příklad 3 – byt v 10. NP (vzorový test, otázka 1)" target="_self" rel="noopener nofollow">STAO_P1 Proslunění &gt; Příklad 3 – byt v 10. NP (vzorový test, otázka 1)</a><br>Bod venku → ; vidí polovinu oblohy: (řez), (půdorys) → . Výška 35 m ani rozměry 25 m nejsou potřeba. Podrobně: <a class="internal-link" href="stao/příklady/stao_p2-činitel-denní-osvětlenosti.html#Příklad z testu – KB v exteriéru u paty objektu" data-href="STAO_P2 Činitel denní osvětlenosti#Příklad z testu – KB v exteriéru u paty objektu" target="_self" rel="noopener nofollow">STAO_P2 Činitel denní osvětlenosti &gt; Příklad z testu – KB v exteriéru u paty objektu</a>b) úroveň denního osvětlení ✓
+EN 17037 normuje 4 kritéria: příspěvek (úroveň) denního světla (, → , ), výhled, proslunění, ochranu před oslněním. Nepředepisuje min. plochu okna, funkci interiéru ani činitel prostupu (a nerozlišuje druh zrakové činnosti). Naměřeno = 89 dB v pásmu 500 Hz → převod na nevážené: dB.
+Odrazivý terén → , m: Chyták: nezapomenout odečíst a použít . b) 0,25 ✓ Pokoj 4 × 3 × 2,7 m: m² m²
+Dělicí delší stěna: m² (tloušťka 150 mm a materiál jsou nadbytečné – je zadané)
+1000 Hz → , takže : <br>Souvisí: <a class="internal-link" href="stao/stao.html" data-href="STAO" target="_self" rel="noopener nofollow">STAO</a> · <a class="internal-link" href="stao/stao_vzorečkovník.html" data-href="STAO_Vzorečkovník" target="_self" rel="noopener nofollow">STAO_Vzorečkovník</a> · <a class="internal-link" href="stao/příklady/stao_příklady-–-přehled.html" data-href="STAO_Příklady – přehled" target="_self" rel="noopener nofollow">STAO_Příklady – přehled</a>]]></description><link>stao/příklady/stao_zt-vzorový-zápočtový-test.html</link><guid isPermaLink="false">STAO/Příklady/STAO_ZT Vzorový zápočtový test.md</guid><pubDate>Sun, 06 Dec 2026 13:41:54 GMT</pubDate><enclosure url="." length="0" type="false"/><content:encoded>&lt;figure&gt;&lt;img src=&quot;.&quot;&gt;&lt;/figure&gt;</content:encoded></item></channel></rss>
